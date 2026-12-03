@@ -450,6 +450,11 @@ const physicsEquations = {
             latex: '\\int_{t_1}^{t_2} \\left(\\frac{1}{2} m v^2(t) - mgx(t) \\right) dt',
             fullEquation: 'S = \\int_{t_1}^{t_2} \\left(\\frac{1}{2} m v^2(t) - mgx(t) \\right) dt',
             explanation: "Action integral in classical mechanics"
+        },
+        {
+            latex: '\\frac{1}{\\mu_0}(E\\times B)',
+            fullEquation: 'S = \\frac{1}{\\mu_0}(E\\times B)',
+            explanation: "Poynting vector, the directional energy flux carried by an electromagnetic field."
         }
     ],
     'T': [
