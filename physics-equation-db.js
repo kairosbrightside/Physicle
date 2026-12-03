@@ -47,7 +47,6 @@ const physicsEquations = {
             fullEquation: 'a_c = \\frac{v^2}{r}',
             explanation: "Formula for centripetal acceleration"
         },
-
         {
             latex: '\\frac{d^2x}{dt^2}',
             fullEquation: 'a = \\frac{d^2x}{dt^2}',
@@ -234,6 +233,11 @@ const physicsEquations = {
             latex: 'e^{i\\frac{\\pi}{2}}',
             fullEquation: 'i = e^{i\\frac{\\pi}{2}}',
             explanation: "Complex number representation, where i is the imaginary unit"
+        },
+        {
+            latex: '\\frac{V}{R} e^{-t/TC}',
+            fullEquation: 'I = \\frac{V_0}{R} e^{-t/TC}',
+            explanation: "Current in a discharging capacitor"
         }
     ],
     'J': [
@@ -499,6 +503,11 @@ const physicsEquations = {
             latex: '-\\frac{G M m}{r}',
             fullEquation: 'U = -\\frac{G M m}{r}',
             explanation: "Gravitational potential energy of two masses separated by distance r"
+        },
+        {
+            latex: '\\frac{1}{2}kx^2',
+            fullEquation: 'U = \\frac{1}{2}kx^2',
+            explanation: "Spring potential energy for a linear spring"
         }
     ],
     'V': [
